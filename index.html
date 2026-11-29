@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101011">
-  <title>Bastos &amp; Marcellus Advogados | Advocacia empresarial</title>
-  <meta name="description" content="Bastos &amp; Marcellus Advogados. Assessoria jurídica empresarial e atuação preventiva e contenciosa. Brasília, Rio Branco e São José do Rio Preto.">
+  <title>Negociação de Dívidas Tributárias Federais | Bastos &amp; Marcellus</title>
+  <meta name="description" content="Assessoria na negociação de dívidas tributárias federais, transação tributária e análise de possibilidades de redução junto à Receita Federal e à PGFN.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Bastos &amp; Marcellus Advogados">
-  <meta property="og:description" content="Advocacia empresarial. Conheça a atuação, a equipe e os endereços do escritório.">
+  <meta property="og:description" content="Assessoria jurídica em negociação, redução e regularização de dívidas tributárias federais.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='8' fill='%23101011'/%3E%3Ctext x='24' y='32' text-anchor='middle' font-family='Georgia' font-size='26' fill='%23ff6f70'%3E%26amp;%3C/text%3E%3C/svg%3E">
   <style>
     :root {
@@ -141,6 +141,55 @@
       html { scroll-behavior:auto; }
       *,*::before,*::after { animation:none !important; transition:none !important; }
     }
+  
+    :root { --copper:#e2ab85; --ink:#161514; --paper:#f5f0e8; --red:#dda87e; }
+    .masthead { background:#171512; }
+    .masthead .wrap { min-height:6.2rem; }
+    .brand { color:#fff; }
+    .brand-mark { width:3.5rem; color:var(--copper); font-style:normal; letter-spacing:-.08em; }
+    .hero { background:#191510; }
+    .hero-art { inset:0 0 0 43%; background:#33261e; }
+    .hero-art::before { display:none; }
+    .hero-art img { object-position:78% center; filter:grayscale(1) sepia(.42) brightness(.8); }
+    .hero::after { background:linear-gradient(90deg,#191510 38%,#191510a6 59%,#19151010 100%),linear-gradient(0deg,#191510c4,transparent 46%); }
+    .hero .wrap { min-height:clamp(34rem,64svh,48rem); padding-block:clamp(3rem,7vw,6rem); }
+    .hero .wrap > * { animation:none; }
+    .hero h1 { max-width:14ch; font-size:clamp(3.2rem,6.8vw,7.1rem); letter-spacing:-.062em; line-height:.94; text-wrap:balance; }
+    .hero h1 em { display:inline; color:var(--copper); letter-spacing:inherit; }
+    .hero .intro { max-width:43ch; }
+    .hero .button { background:#e2ab85; color:#21160f; border-color:#e2ab85; }
+    .hero .button:hover { background:var(--paper); border-color:var(--paper); }
+    .tax-overview { background:var(--paper); color:var(--ink); }
+    .tax-overview .eyebrow,.tax-overview .link:hover { color:#854a2b; }
+    .tax-overview .intro,.tax-overview .procedure p { color:#50453d; }
+    .tax-overview .display { font-size:clamp(2.75rem,5vw,4.8rem); max-width:20ch; }
+    .procedure { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:2.6rem; border-block:1px solid #cbb9a9; }
+    .procedure article { padding:clamp(1.35rem,3vw,2.6rem); }
+    .procedure article:first-child { padding-inline-start:0; }
+    .procedure article + article { border-inline-start:1px solid #cbb9a9; }
+    .procedure h3 { font-size:clamp(1.7rem,2.8vw,2.65rem); letter-spacing:-.03em; margin-bottom:.8rem; }
+    .official-sources { margin-top:1.35rem; display:flex; flex-wrap:wrap; gap:.35rem 1.5rem; }
+    #escritorio { background:#e9dfd2; }
+    #escritorio .eyebrow { color:#854a2b; }
+    .practice,.contact,.site-footer { background:#181512; }
+    .profile .role { color:var(--copper); }
+    .contact-focus { max-width:46ch; margin-top:.9rem; color:var(--muted); }
+    @media (max-width:58rem) {
+      .masthead .wrap { gap:1rem 1.15rem; }
+      .masthead nav { gap:.25rem 1rem; }
+    }
+    @media (max-width:44rem) {
+      .masthead .wrap { min-height:0; gap:.55rem; }
+      .masthead nav { gap:.2rem .85rem; }
+      .masthead nav a { white-space:nowrap; }
+      .hero-art { inset:0; }
+      .hero::after { background:linear-gradient(90deg,#191510f0,#19151073 100%),linear-gradient(0deg,#191510,transparent 72%); }
+      .hero .wrap { min-height:32rem; }
+      .hero h1 { font-size:clamp(3rem,11vw,5.25rem); }
+      .procedure { grid-template-columns:1fr; }
+      .procedure article { padding-inline:0; }
+      .procedure article + article { border-inline-start:0; border-top:1px solid #cbb9a9; }
+    }
   </style>
 </head>
 <body id="inicio">
@@ -148,10 +197,11 @@
   <header class="masthead">
     <div class="wrap">
       <a class="brand" href="#inicio" aria-label="Bastos &amp; Marcellus Advogados, início">
-        <span class="brand-mark" aria-hidden="true">&amp;</span>
+        <span class="brand-mark" aria-hidden="true">BM</span>
         <span class="brand-type">Bastos &amp; Marcellus<small>Advogados</small></span>
       </a>
       <nav aria-label="Menu principal">
+        <a href="#tributario">Dívidas tributárias</a>
         <a href="#escritorio">Escritório</a>
         <a href="#atuacao">Atuação</a>
         <a href="#equipe">Equipe</a>
@@ -165,10 +215,10 @@
         <img src="assets/arquitetura-marcellus.webp" width="1672" height="941" alt="" fetchpriority="high">
       </div>
       <div class="wrap">
-        <p class="eyebrow">Advocacia empresarial</p>
-        <h1 id="titulo">O peso de <em>cada decisão.</em></h1>
-        <p class="intro">Assessoria jurídica empresarial, da prevenção de riscos à condução de disputas.</p>
-        <a class="button" href="#atuacao">Conheça nossa atuação</a>
+        <p class="eyebrow">Advocacia tributária</p>
+        <h1 id="titulo">Negociação de <em>dívidas tributárias federais</em></h1>
+        <p class="intro">Assessoria para empresas e empresários na negociação de débitos federais, com análise das possibilidades de redução e parcelamento.</p>
+        <a class="button" href="#tributario">Entenda as opções de negociação</a>
       </div>
     </section>
     <nav class="offices-strip" aria-label="Endereços do escritório">
@@ -178,14 +228,42 @@
         <a href="#sao-jose">São José do Rio Preto <span>SP</span></a>
       </div>
     </nav>
+
+    <section class="section tax-overview" id="tributario" aria-labelledby="titulo-tributario">
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Direito Tributário</p>
+          <h2 class="display" id="titulo-tributario">Quando é possível reduzir uma dívida federal?</h2>
+          <p class="intro">Em algumas modalidades de transação tributária, pode haver desconto sobre juros, multas e encargo legal. A possibilidade de redução depende da situação do débito, da modalidade disponível e das regras aplicáveis ao contribuinte.</p>
+        </div>
+        <div class="procedure">
+          <article>
+            <h3>Análise dos débitos</h3>
+            <p>Identificamos a origem da cobrança, os valores envolvidos e se o débito está na Receita Federal ou já foi inscrito em Dívida Ativa da União.</p>
+          </article>
+          <article>
+            <h3>Opções de negociação</h3>
+            <p>Avaliamos as modalidades de transação e parcelamento aplicáveis, com atenção a descontos, entrada, prazo e capacidade de pagamento.</p>
+          </article>
+          <article>
+            <h3>Formalização e acompanhamento</h3>
+            <p>Orientamos a adesão ou a apresentação de proposta, conforme a modalidade, e o cumprimento das condições do acordo.</p>
+          </article>
+        </div>
+        <nav class="official-sources" aria-label="Informações oficiais sobre transação tributária">
+          <a class="link" href="https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao">Dívida ativa · PGFN</a>
+          <a class="link" href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/transacao-tributaria/transacao-tributaria-sobre/transacao-tributaria">Transação · Receita Federal</a>
+        </nav>
+      </div>
+    </section>
     <section class="section" id="escritorio" aria-labelledby="titulo-escritorio">
       <div class="wrap overview">
         <div>
           <p class="eyebrow">O escritório</p>
-          <h2 class="display" id="titulo-escritorio">Antes da decisão, o contexto.</h2>
+          <h2 class="display" id="titulo-escritorio">Advocacia empresarial e tributária</h2>
         </div>
         <div class="intro">
-          <p>O Bastos &amp; Marcellus Advogados atua em questões que fazem parte da rotina e das decisões das empresas.</p>
+          <p>O Bastos &amp; Marcellus Advogados assessora empresas e empresários, com atuação em negociação e regularização de passivos tributários federais.</p>
           <p>O trabalho reúne orientação preventiva e atuação contenciosa. A análise considera o contexto de cada negócio, os riscos envolvidos e os caminhos disponíveis.</p>
         </div>
       </div>
@@ -199,6 +277,10 @@
         </div>
         <div class="practice-list">
           <details open>
+            <summary>Direito Tributário</summary>
+            <p>Assessoria na negociação de débitos federais, incluindo análise de transação tributária, parcelamento e hipóteses de redução.</p>
+          </details>
+          <details>
             <summary>Direito Empresarial</summary>
             <p>Orientação sobre questões jurídicas ligadas à atividade empresarial e aos riscos envolvidos nas decisões do negócio.</p>
           </details>
@@ -251,6 +333,7 @@
           <div>
             <p class="eyebrow">Contato</p>
             <h2 class="display" id="titulo-contato">Endereços e contato</h2>
+            <p class="contact-focus">Para assuntos relativos a dívidas tributárias federais, consulte os canais profissionais dos sócios.</p>
           </div>
           <a class="button" href="#equipe">E-mails da equipe</a>
         </div>
